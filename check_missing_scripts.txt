@@ -1,0 +1,60 @@
+Unity Missing Scripts Diagnostic Guide
+
+Based on your Unity scene with missing prefabs, here's how to check for missing scripts:
+
+## Console Window Check:
+1. Open Window → General → Console
+2. Look for these error patterns:
+   - "Missing (Mono) script"
+   - "Script attached to '[ObjectName]' is missing"
+   - "Missing script reference"
+
+## Common Missing Scripts to Check:
+
+### Lighting Objects (ceiling_lamp variants):
+- LightController scripts
+- ToggleLight scripts
+- Animation scripts
+
+### Furniture (SOFA, Chair, Theater_Chair):
+- Interaction scripts
+- Chair scripts
+- Seating scripts
+- Collision detection scripts
+
+### Windows:
+- WindowManager scripts
+- ToggleWindow scripts
+- UI scripts
+
+### Custom Objects (untitled objects):
+- Custom behavior scripts
+- Animation scripts
+- Interaction handlers
+
+## How to Fix Missing Scripts:
+
+### Method 1: Reattach Scripts
+1. Select object in Hierarchy with "Missing (MonoScript)"
+2. In Inspector, click the broken script component
+3. Assign the correct script file from Project window
+4. Click Apply
+
+### Method 2: Remove Missing Scripts
+1. If script is no longer needed, right-click the missing script
+2. Select "Remove Component"
+3. This converts the object to a regular GameObject
+
+### Method 3: Recreate Scripts
+1. Delete objects with missing scripts
+2. Create new objects from scratch
+3. Re-attach working scripts
+
+## Script File Locations to Check:
+- Assets/Scripts/
+- Assets/Scripts/Gameplay/
+- Assets/Scripts/UI/
+- Assets/Scripts/Environment/
+- Assets/Scripts/Interaction/
+
+Check these locations for the missing scripts and ensure they're in the correct folders.
